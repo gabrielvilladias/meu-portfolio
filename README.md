@@ -62,7 +62,7 @@ Há também um tema claro (fundo `#EEF2F6`, texto `#1A212A`, destaque `#1A52A8`)
 - **Framework:** Bootstrap 5.3.3.
 - **Logos das tecnologias (`img/tecnologias/`):** ícones do Simple Icons (licença CC0) e do Devicon (licença MIT, só o do SQL Server). O ícone de SQL é o "database" do Bootstrap Icons (licença MIT).
 - **Referência visual:** inspirado no estilo de portfólios minimalistas com tema escuro, como o de Brittany Chiang. O código foi escrito do zero.
-- **Uso de IA:** usei o Claude Code (Anthropic) como apoio para implementar, revisar o código e redigir este README. O conteúdo, o design e as decisões de estrutura foram definidos e codados por mim, foram realizdos testes em todo o código.
+- **Uso de IA:** usei o Claude Code (Anthropic) como apoio para implementar, revisar o código e redigir este README. O conteúdo, o design e as decisões de estrutura foram definidos e codados por mim, foram realizados testes em todo o código.
 
 ## Links
 
