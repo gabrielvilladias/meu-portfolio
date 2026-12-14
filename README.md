@@ -50,6 +50,10 @@ Há também um tema claro (fundo `#EEF2F6`, texto `#1A212A`, destaque `#1A52A8`)
 
 ## Como abrir
 
+Versão publicada (GitHub Pages): https://gabrielvilladias.github.io/meu-portfolio/
+
+Para abrir a partir do arquivo compactado:
+
 1. Descompacte o arquivo `.zip`.
 2. Abra o arquivo `index.html` no navegador.
 
