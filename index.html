@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<!-- lang pt-BR para o navegador e o leitor de tela. O data-bs-theme é o tema do Bootstrap, o JS troca dark e light. -->
+<html lang="pt-BR" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Gabriel Villa Dias: análise de dados, automações e sistemas web para a educação capixaba.">
+  <title>Gabriel Villa Dias | Portfólio</title>
+
+  <!-- Google Fonts: Fraunces (títulos), IBM Plex Sans (texto) e IBM Plex Mono (detalhes) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+
+  <!-- Bootstrap primeiro, meu CSS depois, para o meu sobrescrever -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="topo">
+  <!-- só aparece com Tab: pula o menu -->
+  <a class="visually-hidden-focusable pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Menu fixo no topo. No celular vira o botão de hambúrguer -->
+  <header class="topo-site sticky-top">
+    <nav class="navbar navbar-expand-lg" aria-label="Menu principal">
+      <div class="container">
+        <a class="navbar-brand marca" href="#inicio">gabriel<span class="marca-ponto">.</span>villa<span class="marca-ponto">.</span>dias</a>
+
+        <!-- o target tem que ser o id do bloco logo abaixo -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-principal" aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir ou fechar o menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu-principal">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="#sobre"><span class="num">01.</span> Sobre</a></li>
+            <li class="nav-item"><a class="nav-link" href="#formacao"><span class="num">02.</span> Formação</a></li>
+            <li class="nav-item"><a class="nav-link" href="#habilidades"><span class="num">03.</span> Habilidades</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projetos"><span class="num">04.</span> Projetos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#trajetoria"><span class="num">05.</span> Trajetória</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contato"><span class="num">06.</span> Contato</a></li>
+            <li class="nav-item mt-2 mt-lg-0 ms-lg-2">
+              <button type="button" class="btn btn-sm btn-tema" id="botao-tema" aria-pressed="false">Tema claro</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- conteúdo principal -->
+  <main id="conteudo">
+
+    <!-- Início (hero), com o único h1 da página -->
+    <section id="inicio" class="hero" aria-labelledby="titulo-hero">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-12 col-lg-7">
+            <p class="rotulo">Olá, meu nome é</p>
+            <h1 id="titulo-hero">Gabriel Villa Dias</h1>
+            <p class="hero-frase">Análise de dados, automações e sistemas web para a educação capixaba</p>
+            <p class="hero-texto">Trabalho com dados e estatística desde a graduação em Matemática no IFES. Hoje uso Python, SQL e Power BI para relatórios e automações, e também desenvolvo e mantenho sistemas web e plugins para o Moodle.</p>
+            <div class="d-flex flex-wrap gap-3">
+              <a class="btn btn-destaque" href="#projetos">Ver projetos</a>
+              <a class="btn btn-contorno" href="#contato">Entrar em contato</a>
+            </div>
+          </div>
+          <div class="col-8 col-sm-6 col-lg-4 offset-lg-1 mx-auto mx-lg-0">
+            <div class="foto-moldura">
+              <!-- width e height evitam o pulo do layout enquanto a imagem carrega -->
+              <img class="foto img-fluid" src="img/foto-gabriel.jpg" width="720" height="720" alt="Retrato de Gabriel Villa Dias sorrindo, de óculos e camiseta preta, ao ar livre">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01. Sobre -->
+    <section id="sobre" class="secao" aria-labelledby="titulo-sobre">
+      <div class="container">
+        <!-- número só de enfeite, por isso aria-hidden -->
+        <h2 id="titulo-sobre" class="titulo-secao"><span class="numero" aria-hidden="true">01.</span> Sobre mim</h2>
+        <div class="row">
+          <div class="col-12 col-lg-9 col-xl-8">
+            <p>Trabalho com dados desde 2015, quando conheci Python e R nas disciplinas de estatística da graduação em Matemática no IFES. Hoje, como Técnico Pedagógico na equipe de Tecnologias do Centro de Formação dos Profissionais da Educação do Espírito Santo (Cefope), é isso que mais faço: consultas SQL, relatórios, painéis em Power BI e automações em Python para o Moodle.</p>
+            <p>Também desenvolvo e mantenho sistemas web e plugins em PHP para o Moodle, como o Presença Cefope, sistema de registro de presença nos encontros presenciais e síncronos das formações.</p>
+            <p class="mb-0">Sou técnico em Administração e especialista em Práticas Pedagógicas, professor efetivo da rede estadual (SEDU/ES) e estudante de Tecnologia em Análise e Desenvolvimento de Sistemas no IFES.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. Formação, da mais recente para a mais antiga -->
+    <section id="formacao" class="secao" aria-labelledby="titulo-formacao">
+      <div class="container">
+        <h2 id="titulo-formacao" class="titulo-secao"><span class="numero" aria-hidden="true">02.</span> Formação</h2>
+
+        <!-- g-5 direto dava rolagem horizontal no celular, por isso g-4 g-lg-5 -->
+        <div class="row g-4 g-lg-5">
+          <div class="col-12 col-lg-8">
+            <div class="entrada">
+              <p class="entrada-data">2026 · em andamento</p>
+              <h3 class="entrada-titulo">Tecnologia em Análise e Desenvolvimento de Sistemas</h3>
+              <p class="entrada-instituicao">Instituto Federal do Espírito Santo (IFES)</p>
+            </div>
+            <div class="entrada">
+              <p class="entrada-data">2021</p>
+              <h3 class="entrada-titulo">Aperfeiçoamento em Tecnologias Digitais Aplicadas à Educação</h3>
+              <p class="entrada-instituicao">Instituto Federal do Espírito Santo (IFES)</p>
+            </div>
+            <div class="entrada">
+              <p class="entrada-data">2019 · 2020</p>
+              <h3 class="entrada-titulo">Especialização em Práticas Pedagógicas</h3>
+              <p class="entrada-instituicao">Instituto Federal do Espírito Santo (IFES)</p>
+            </div>
+            <div class="entrada">
+              <p class="entrada-data">2019 · 2020</p>
+              <h3 class="entrada-titulo">Mestrado em Modelagem Matemática Computacional</h3>
+              <p class="entrada-instituicao">Universidade Federal de Pelotas (UFPEL) · cursado parcialmente</p>
+            </div>
+            <div class="entrada">
+              <p class="entrada-data">2014 · 2017</p>
+              <h3 class="entrada-titulo">Licenciatura em Matemática</h3>
+              <p class="entrada-instituicao">Instituto Federal do Espírito Santo (IFES)</p>
+            </div>
+            <div class="entrada">
+              <p class="entrada-data">2013</p>
+              <h3 class="entrada-titulo">Técnico em Administração</h3>
+              <p class="entrada-instituicao">Serviço Nacional de Aprendizagem Comercial (SENAC)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. Habilidades, começando por dados -->
+    <section id="habilidades" class="secao" aria-labelledby="titulo-habilidades">
+      <div class="container">
+        <h2 id="titulo-habilidades" class="titulo-secao"><span class="numero" aria-hidden="true">03.</span> Habilidades</h2>
+
+        <!-- só 3 grupos, com o que uso de verdade. Dentro de Dados a ordem é do que mais uso -->
+        <div class="row g-4 g-lg-5">
+          <div class="col-12">
+            <h3 class="grupo-titulo">Dados</h3>
+            <ul class="lista-logos">
+                <li class="tec"><img src="img/tecnologias/python.svg" alt="Python" width="32" height="32"><span aria-hidden="true">Python</span></li>
+                <li class="tec"><img src="img/tecnologias/sql.svg" alt="SQL" width="32" height="32"><span aria-hidden="true">SQL</span></li>
+                <li class="tec"><img src="img/tecnologias/powerbi.svg" alt="Power BI" width="32" height="32"><span aria-hidden="true">Power BI</span></li>
+                <li class="tec"><img src="img/tecnologias/excel.svg" alt="Excel avançado" width="32" height="32"><span aria-hidden="true">Excel avançado</span></li>
+                <li class="tec"><img src="img/tecnologias/r.svg" alt="R" width="32" height="32"><span aria-hidden="true">R</span></li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <h3 class="grupo-titulo">Desenvolvimento</h3>
+            <ul class="lista-logos">
+                <li class="tec"><img src="img/tecnologias/typescript.svg" alt="TypeScript" width="32" height="32"><span aria-hidden="true">TypeScript</span></li>
+                <li class="tec"><img src="img/tecnologias/javascript.svg" alt="JavaScript" width="32" height="32"><span aria-hidden="true">JavaScript</span></li>
+                <li class="tec"><img src="img/tecnologias/react.svg" alt="React" width="32" height="32"><span aria-hidden="true">React</span></li>
+                <li class="tec"><img src="img/tecnologias/nodedotjs.svg" alt="Node.js" width="32" height="32"><span aria-hidden="true">Node.js</span></li>
+                <li class="tec"><img src="img/tecnologias/prisma.svg" alt="Prisma" width="32" height="32"><span aria-hidden="true">Prisma</span></li>
+                <li class="tec"><img src="img/tecnologias/php.svg" alt="PHP" width="32" height="32"><span aria-hidden="true">PHP</span></li>
+            </ul>
+          </div>
+
+          <div class="col-12 col-md-6">
+            <h3 class="grupo-titulo">Bancos e plataformas</h3>
+            <ul class="lista-logos">
+                <li class="tec"><img src="img/tecnologias/postgresql.svg" alt="PostgreSQL" width="32" height="32"><span aria-hidden="true">PostgreSQL</span></li>
+                <li class="tec"><img src="img/tecnologias/sqlserver.svg" alt="SQL Server" width="32" height="32"><span aria-hidden="true">SQL Server</span></li>
+                <li class="tec"><img src="img/tecnologias/mysql.svg" alt="MySQL" width="32" height="32"><span aria-hidden="true">MySQL</span></li>
+                <li class="tec"><img src="img/tecnologias/moodle.svg" alt="Moodle" width="32" height="32"><span aria-hidden="true">Moodle</span></li>
+            </ul>
+          </div>
+
+          <!-- nas logos o alt é o nome da tecnologia; o texto ao lado fica com aria-hidden para não ler duas vezes -->
+          <div class="col-12">
+            <h3 class="grupo-titulo">Também uso</h3>
+            <ul class="lista-apoio">
+              <li><img src="img/tecnologias/git.svg" alt="Git" width="18" height="18"><span aria-hidden="true">Git</span></li>
+              <li><img src="img/tecnologias/github.svg" alt="GitHub" width="18" height="18"><span aria-hidden="true">GitHub</span></li>
+              <li><img src="img/tecnologias/docker.svg" alt="Docker" width="18" height="18"><span aria-hidden="true">Docker</span></li>
+              <li><img src="img/tecnologias/nestjs.svg" alt="NestJS" width="18" height="18"><span aria-hidden="true">NestJS</span></li>
+              <li><img src="img/tecnologias/figma.svg" alt="Figma" width="18" height="18"><span aria-hidden="true">Figma</span></li>
+              <li><img src="img/tecnologias/vite.svg" alt="Vite" width="18" height="18"><span aria-hidden="true">Vite</span></li>
+              <li><img src="img/tecnologias/claudecode.svg" alt="Claude Code" width="18" height="18"><span aria-hidden="true">Claude Code</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. Projetos -->
+    <section id="projetos" class="secao" aria-labelledby="titulo-projetos">
+      <div class="container">
+        <h2 id="titulo-projetos" class="titulo-secao"><span class="numero" aria-hidden="true">04.</span> Projetos</h2>
+        <p class="texto-apoio">O que construo e mantenho, no trabalho e fora dele.</p>
+
+        <div id="lista-projetos">
+
+          <article class="projeto">
+            <div class="row gy-2">
+              <div class="col-12 col-md-3 col-xl-2"><p class="projeto-status">Rotina</p></div>
+              <div class="col-12 col-md-9 col-xl-10">
+                <h3 class="projeto-titulo">Relatórios e painéis interativos de dados</h3>
+                <p class="projeto-texto">Consultas em SQL Server, PostgreSQL e MySQL, com extração de dados para as gerências, relatórios e painéis interativos em Power BI para acompanhamento das formações do Cefope e dos programas de estágio.</p>
+                <ul class="lista-etiquetas" aria-label="Tecnologias do projeto">
+                  <li>SQL</li><li>Python</li><li>Power BI</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="projeto">
+            <div class="row gy-2">
+              <div class="col-12 col-md-3 col-xl-2"><p class="projeto-status">Em produção</p></div>
+              <div class="col-12 col-md-9 col-xl-10">
+                <h3 class="projeto-titulo">Automações para o Moodle</h3>
+                <p class="projeto-texto">Pipelines que automatizam a criação de turmas nos ambientes Moodle: Plataforma de Cursos, Cefope MOOC e Plataforma do Estudante. O processo importa os alunos do SGF (Sistema de Gestão de Formações) ou do SEGES (Sistema Estadual de Gestão Escolar), aplica os filtros de deferimento das inscrições, restaura os backups das salas modelo, insere as imagens de capa e matricula os alunos. Um robô em Node.js com Puppeteer opera o navegador e executa todas as etapas sem trabalho manual.</p>
+                <p class="projeto-texto">Em 2026, a Plataforma do Estudante, ofertada a toda a rede estadual, reúne 874 turmas, com 7.861 alunos e 413 professores cadastrados. O SGF atende os profissionais da educação, com cerca de 12 mil professores ativos, além de gestores, coordenadores pedagógicos, pedagogos, cuidadores e secretários escolares.</p>
+                <ul class="lista-etiquetas" aria-label="Tecnologias do projeto">
+                  <li>Python</li><li>Node.js</li><li>Puppeteer</li><li>Moodle</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="projeto">
+            <div class="row gy-2">
+              <div class="col-12 col-md-3 col-xl-2"><p class="projeto-status">Em produção</p></div>
+              <div class="col-12 col-md-9 col-xl-10">
+                <h3 class="projeto-titulo">ProntoPresença</h3>
+                <p class="projeto-texto">Sistema de chamada da formação presencial em primeiros socorros, realizada pelo Cefope em parceria com o Corpo de Bombeiros do ES. Faço a administração e manutenção do sistema e sou responsável pelo pipeline que automatiza o processo, da inscrição do cursista até a certificação no Portal e-Certificados do Governo do Estado do Espírito Santo.</p>
+                <ul class="lista-etiquetas" aria-label="Tecnologias do projeto">
+                  <li>TypeScript</li><li>Node.js</li><li>React</li><li>PostgreSQL</li><li>Prisma</li><li>Python</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="projeto">
+            <div class="row gy-2">
+              <div class="col-12 col-md-3 col-xl-2"><p class="projeto-status">Em desenvolvimento</p></div>
+              <div class="col-12 col-md-9 col-xl-10">
+                <h3 class="projeto-titulo">Presença Cefope</h3>
+                <p class="projeto-texto">Sistema web em desenvolvimento para registrar a presença em todas as formações do Cefope com encontros presenciais ou síncronos. Funciona como uma chamada digital e vai substituir o ProntoPresença, que hoje atende uma única formação. Sou o responsável pelo desenvolvimento.</p>
+                <ul class="lista-etiquetas" aria-label="Tecnologias do projeto">
+                  <li>TypeScript</li><li>Node.js</li><li>React</li><li>PostgreSQL</li><li>Prisma</li><li>Python</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="projeto">
+            <div class="row gy-2">
+              <div class="col-12 col-md-3 col-xl-2"><p class="projeto-status">Em produção</p></div>
+              <div class="col-12 col-md-9 col-xl-10">
+                <h3 class="projeto-titulo">Plugins para o Moodle</h3>
+                <p class="projeto-texto">Plugins em PHP para os ambientes Moodle do Cefope. Mantenho os plugins personalizados já existentes, como o de agendamento de encontros presenciais. Desenvolvi, com um colega de equipe, o plugin de vitrine da página inicial do Cefope MOOC e o de personalização das salas. Este último acrescenta à página principal de cada sala cards de progresso de notas por tópico, avisos, fórum de dúvidas e comunicação com os professores, além de um anel de progresso e ajustes visuais no tema Moove via CSS.</p>
+                <ul class="lista-etiquetas" aria-label="Tecnologias do projeto">
+                  <li>PHP</li><li>Moodle</li><li>HTML</li><li>CSS</li><li>JavaScript</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="projeto">
+            <div class="row gy-2">
+              <div class="col-12 col-md-3 col-xl-2"><p class="projeto-status">Em produção</p></div>
+              <div class="col-12 col-md-9 col-xl-10">
+                <h3 class="projeto-titulo">Revista Arandu</h3>
+                <p class="projeto-texto">Administração da Revista Arandu, publicação eletrônica (ISSN 3086-5824) da Secretaria de Estado da Educação (SEDU/ES), produzida pelo Cefope. A revista roda sobre o OJS (Open Journal Systems), plataforma aberta para gestão e publicação de periódicos científicos.</p>
+                <ul class="lista-etiquetas" aria-label="Tecnologias do projeto">
+                  <li>OJS</li><li>PHP</li><li>PostgreSQL</li><li>HTML</li><li>CSS</li><li>JavaScript</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="projeto">
+            <div class="row gy-2">
+              <div class="col-12 col-md-3 col-xl-2"><p class="projeto-status">Projeto pessoal<br>(Em desenvolvimento)</p></div>
+              <div class="col-12 col-md-9 col-xl-10">
+                <h3 class="projeto-titulo">Minhas Aulas</h3>
+                <p class="projeto-texto">Software pessoal em desenvolvimento para substituir a minha planilha de planejamento de aulas. Reúne as aulas por turma e sala, o planejamento, as observações sobre o que foi ou não cumprido e o controle do que já foi lançado no SEGES.</p>
+                <ul class="lista-etiquetas" aria-label="Tecnologias do projeto">
+                  <li>TypeScript</li><li>Node.js</li><li>React</li><li>Figma</li><li>PostgreSQL</li><li>Prisma</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="projeto">
+            <div class="row gy-2">
+              <div class="col-12 col-md-3 col-xl-2"><p class="projeto-status">Projeto pessoal</p></div>
+              <div class="col-12 col-md-9 col-xl-10">
+                <h3 class="projeto-titulo">MeuIPTV</h3>
+                <p class="projeto-texto">Cliente desktop de uso pessoal, em Python, para provedores de IPTV que usam a API Xtream Codes.</p>
+                <ul class="lista-etiquetas" aria-label="Tecnologias do projeto">
+                  <li>Python</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 05. Trajetória profissional -->
+    <section id="trajetoria" class="secao" aria-labelledby="titulo-trajetoria">
+      <div class="container">
+        <h2 id="titulo-trajetoria" class="titulo-secao"><span class="numero" aria-hidden="true">05.</span> Trajetória profissional</h2>
+
+        <div class="row g-4 g-lg-5">
+          <div class="col-12 col-lg-8">
+            <div class="entrada">
+              <p class="entrada-data">03/2026 · hoje</p>
+              <h3 class="entrada-titulo">Técnico Pedagógico no Cefope (SEDU/ES)</h3>
+              <p>Atuo na equipe de Tecnologias, com dados, relatórios, painéis, automações e sistemas das formações dos profissionais da rede estadual.</p>
+            </div>
+            <div class="entrada">
+              <p class="entrada-data">2022 · 2026</p>
+              <h3 class="entrada-titulo">Professor de Matemática da rede estadual do Espírito Santo (SEDU/ES)</h3>
+              <p>Ministrei Matemática, Estatística, Matemática Financeira, Educação Financeira, Projetos em Educação Financeira e Fiscal, Matemática e Sociedade e eletivas. Preparei a equipe de xadrez da EEEFM Clotilde Rato para os Jogos na Rede do Espírito Santo, com 1º lugar regional e 2º lugar estadual em 2024, e 2º, 3º e 4º lugares regionais em 2025.</p>
+            </div>
+            <div class="entrada">
+              <p class="entrada-data">2014 · 2017</p>
+              <h3 class="entrada-titulo">Bolsista do PIBID (IFES) e estagiário de formação docente (SEDU/ES)</h3>
+              <p>Participei da iniciação à docência no IFES desde o 1º período da graduação em Matemática e realizei estágio de formação docente na rede estadual no período de 2016 a 2017.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. Contato -->
+    <section id="contato" class="secao" aria-labelledby="titulo-contato">
+      <div class="container">
+        <h2 id="titulo-contato" class="titulo-secao"><span class="numero" aria-hidden="true">06.</span> Contato</h2>
+        <p class="texto-apoio">Procurando alguém para dados ou desenvolvimento? Envie uma mensagem. Os campos com * são obrigatórios.</p>
+
+        <div class="row g-4">
+          <div class="col-12 col-lg-7">
+            <!-- mensagem de sucesso, escondida até o JS mostrar -->
+            <div id="mensagem-envio" class="alert alert-success d-none" role="status" aria-live="polite" tabindex="-1"></div>
+
+            <!-- novalidate: quem valida é o meu JS -->
+            <form id="form-contato" novalidate>
+              <div class="row g-3">
+                <div class="col-12 col-md-6">
+                  <label for="nome" class="form-label">Nome *</label>
+                  <input type="text" class="form-control" id="nome" name="nome" autocomplete="name" required>
+                  <div class="invalid-feedback"></div>
+                </div>
+                <div class="col-12 col-md-6">
+                  <label for="email" class="form-label">E-mail *</label>
+                  <input type="email" class="form-control" id="email" name="email" autocomplete="email" required>
+                  <div class="invalid-feedback"></div>
+                </div>
+                <div class="col-12">
+                  <label for="assunto" class="form-label">Assunto</label>
+                  <select class="form-select" id="assunto" name="assunto">
+                    <option value="">Selecione um assunto</option>
+                    <option value="oportunidade">Oportunidade profissional</option>
+                    <option value="projeto">Projeto ou parceria</option>
+                    <option value="duvida">Dúvida sobre um trabalho</option>
+                    <option value="outro">Outro assunto</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="mensagem" class="form-label">Mensagem *</label>
+                  <textarea class="form-control" id="mensagem" name="mensagem" rows="5" maxlength="500" required></textarea>
+                  <div class="invalid-feedback"></div>
+                  <div class="form-text text-end" id="contador-mensagem">0/500 caracteres</div>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-destaque btn-lg">Enviar mensagem</button>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <aside class="col-12 col-lg-4 offset-lg-1" aria-label="Outras formas de contato">
+            <dl class="dados-contato">
+              <dt>Local</dt>
+              <dd>Vitória, Espírito Santo</dd>
+              <dt>E-mail</dt>
+              <dd><a href="mailto:gabriel.villa.dias@hotmail.com">gabriel.villa.dias@hotmail.com</a></dd>
+              <dt>GitHub</dt>
+              <dd><a href="https://github.com/gabrielvilladias" target="_blank" rel="noopener noreferrer">github.com/gabrielvilladias</a></dd>
+              <dt>Currículo Lattes</dt>
+              <dd><a href="https://lattes.cnpq.br/3132222124166755" target="_blank" rel="noopener noreferrer">lattes.cnpq.br/3132222124166755</a></dd>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="mb-0">&copy; 2026 Gabriel Villa Dias. Todos os direitos reservados.</p>
+      <p class="mb-0"><a href="https://github.com/gabrielvilladias" target="_blank" rel="noopener noreferrer">GitHub</a> &middot; Feito com HTML, CSS, JavaScript e Bootstrap</p>
+    </div>
+  </footer>
+
+  <!-- voltar ao topo -->
+  <button type="button" id="voltar-ao-topo" class="btn btn-destaque botao-topo" aria-label="Voltar ao topo da página">&#8593;</button>
+
+  <!-- scripts no fim; o do Bootstrap vem antes do meu -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
